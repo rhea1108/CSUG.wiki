@@ -13,7 +13,7 @@ Welcome to the CSUG wiki!
 
 [《Scala编程（第3版）》](https://book.douban.com/subject/27591387)
 
-作者: 【德】Martin Odersky（马丁.奥德斯基） / 【美】Lex Spoon（莱·斯彭） / 【美】Bill Venners（比尔·凡纳斯） 
+作者: [德]Martin Odersky（马丁.奥德斯基） / [美]Lex Spoon（莱·斯彭） / [美]Bill Venners（比尔·凡纳斯） 
 
 译者: 高宇翔 
 
