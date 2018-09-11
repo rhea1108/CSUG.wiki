@@ -2,7 +2,7 @@ Welcome to the CSUG wiki!
 
 # Scala书籍汇总
 
-[《Scala与Clojure函数式编程模式》](https://book.douban.com/subject/26386810/)
+###[《Scala与Clojure函数式编程模式》](https://book.douban.com/subject/26386810/)
 
 作者：[美] Michael Bevilacqua-Linn 
 
@@ -10,7 +10,9 @@ Welcome to the CSUG wiki!
 
 出版时间：2015-05-01
 
-[《Scala程序设计（第2版）》](https://book.douban.com/subject/26740545/)
+
+
+###[《Scala程序设计（第2版）》](https://book.douban.com/subject/26740545/)
 
 作者: [美] Dean Wampler / [美] Alex Payne 
 
@@ -20,7 +22,7 @@ Welcome to the CSUG wiki!
 
 
 
-[《Scala编程（第3版）》](https://book.douban.com/subject/27591387)
+###[《Scala编程（第3版）》](https://book.douban.com/subject/27591387)
 
 作者: [德]Martin Odersky（马丁.奥德斯基） / [美]Lex Spoon（莱·斯彭） / [美]Bill Venners（比尔·凡纳斯） 
 
