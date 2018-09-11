@@ -1,6 +1,6 @@
 Welcome to the CSUG wiki!
 
-# Scala书籍汇总
+# Scala 书籍汇总
 
 ### [《Scala与Clojure函数式编程模式》](https://book.douban.com/subject/26386810/)
 
@@ -31,3 +31,4 @@ Welcome to the CSUG wiki!
 出版时间: 2018-1-1
 
 
+# Scala 大牛汇总
