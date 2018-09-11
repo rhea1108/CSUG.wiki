@@ -37,6 +37,9 @@ Welcome to the CSUG wiki!
 # Scala Meetup 汇总
 ### 2018年
 9月2日 深圳 >>>
+
 9月15日 杭州 >>> https://jinshuju.net/f/6KGbTz
+
 10月13日 北京 >>> https://jinshuju.net/f/reOMnj
+
 10月20日 上海 >>> https://jinshuju.net/f/vTptPn
