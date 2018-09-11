@@ -19,7 +19,7 @@ Welcome to the CSUG wiki!
 
 出版时间: 2018-1-1
 
-[《Scala程序设计（第2版）》]（https://book.douban.com/subject/26740545/）
+[《Scala程序设计（第2版）》](https://book.douban.com/subject/26740545/)
 
 作者: [美] Dean Wampler / [美] Alex Payne 
 
